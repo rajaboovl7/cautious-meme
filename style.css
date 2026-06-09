@@ -1,0 +1,64 @@
+
+.sarlavha{
+    display: inline-flex;
+}
+h1{
+    text-align: center;
+}
+h2{
+text-align: center;
+}
+input{
+   width: 405px;
+   margin-left: 75px;
+}
+.input{
+    margin-left: 95px;
+}
+.div{
+    margin-left: 375px;
+    background-color: rgb(255, 241, 214);
+    width: 600px;
+    padding: 15px;
+}
+.input-2{
+    margin-left: 108px;
+}
+button{
+    width: 550px;
+    margin-left: 25px;
+}
+.matn span{
+    background-color: aqua;
+   display:table-cell ;
+   padding-left: 120px;
+   width: 220px;
+   height: 30px;
+   padding-top:8px;
+   margin-right: 0px;
+   font:900px ;
+}
+footer button{
+    background-color: black;
+    color: white;
+} 
+.matn-2 span{
+    display:table-cell ;
+    padding-left: 120px;
+    width: 220px;
+    height: 30px;
+    padding-top:8px;
+    background-color: green;
+}
+.matn-3 span{
+    display:table-cell ;
+    padding-left: 120px;
+    width: 220px;
+    height: 30px;
+    padding-top:8px;
+    background-color: darkorange;
+} 
+nav{
+    margin-left: 170px;
+    padding-top: 0px;
+}
